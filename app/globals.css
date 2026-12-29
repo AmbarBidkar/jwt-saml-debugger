@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root { color-scheme: light dark; }
+
+@theme {
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-page: light-dark(#eef1f0, #101615);
+  --color-panel: light-dark(#ffffff, #18211f);
+  --color-line: light-dark(#cdd6d3, #2f3d39);
+  --color-ink: light-dark(#14201d, #e4ecea);
+  --color-dim: light-dark(#50605b, #9db0aa);
+  --color-accent: light-dark(#0b6b57, #5fd0b3);
+  --color-on-accent: light-dark(#ffffff, #0d1513);
+  --color-head: light-dark(#a8325a, #f28bab);
+  --color-body: light-dark(#2456b8, #8fb4ff);
+  --color-sign: light-dark(#8a5a00, #e9b659);
+  --color-good: light-dark(#0f6b45, #67d6a3);
+  --color-bad: light-dark(#ad2a1a, #ff9284);
+}
+
+body { background: var(--color-page); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+button { cursor: pointer; }
